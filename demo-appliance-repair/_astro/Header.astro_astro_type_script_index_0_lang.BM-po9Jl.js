@@ -1,0 +1,1 @@
+for(let e of document.querySelectorAll(`[data-mobile-menu]`))e.addEventListener(`click`,t=>{t.target.closest(`a`)&&(e.open=!1)});
