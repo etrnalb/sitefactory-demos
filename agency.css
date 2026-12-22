@@ -206,6 +206,14 @@ figcaption { display: grid; gap: var(--space-3xs); font-size: var(--text-sm); co
 .wall a:hover { translate: 0 calc(-1 * var(--space-2xs)); }
 .wall img { width: 100%; margin-bottom: var(--space-lg); border: var(--frame) solid var(--color-ink); box-shadow: var(--shadow-card); }
 .wall-who { font-size: var(--text-sm); color: var(--color-muted); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+.wall-yours { display: grid; align-content: center; justify-items: center; gap: var(--space-lg); aspect-ratio: 390 / 760; padding: var(--space-md); border: var(--frame) dashed var(--color-ink); text-align: center; }
+.wall-yours p { font: 700 clamp(1.25rem, 2.2vw, 2rem)/1.05 var(--font-display); text-transform: uppercase; text-wrap: balance; }
+.wall-yours .btn { padding-inline: var(--space-md); white-space: normal; min-height: 52px; line-height: 1.1; }
+.wall-section--compare .wall { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 60.01rem) {
+  .wall-section--compare .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: var(--gap-columns); }
+  .wall-section--compare .head-split { display: block; margin: 0; } .wall-section--compare h2 { font-size: clamp(2rem, 3vw, 2.9rem); } .wall-section--compare .lead { margin-top: var(--space-md); }
+}
 @media (max-width: 60rem) {
   .list-head { grid-template-columns: minmax(0, 1fr); }
 }
@@ -214,6 +222,7 @@ figcaption { display: grid; gap: var(--space-3xs); font-size: var(--text-sm); co
   .list-head { gap: var(--space-md); }
   .wall-section .head-split { margin-bottom: var(--space-lg); gap: var(--space-sm); }
   .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--space-lg); }
+  .wall-section--compare .wall { gap: var(--space-md); } .wall-section--compare .cap-name { display: none; } .wall-section--compare .wall img { box-shadow: 3px 3px 0 var(--color-ink); }
   .wall img { margin-bottom: var(--space-md); }
 }
 @media (prefers-reduced-motion: reduce) {
